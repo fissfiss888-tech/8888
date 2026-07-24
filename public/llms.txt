@@ -1,0 +1,12 @@
+# EBT Edge
+
+> Check your EBT card balance, find state-specific information, and manage your benefits online.
+
+This site helps EBT cardholders check their balance, learn about their state's EBT program, and access account tools.
+
+## Pages
+- [Home](/): Check EBT balance and get started
+- [States directory](/states): Browse EBT information by US state
+
+## Optional
+- [Add account](/add-account): Add an EBT card to check balance

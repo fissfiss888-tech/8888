@@ -1,0 +1,82 @@
+# Do NOT enumerate secret/sensitive paths here — robots.txt is public and
+# listing them just hands attackers a map. Admin lives behind an obfuscated
+# slug and is protected by X-Robots-Tag/noindex headers + server auth instead.
+User-agent: *
+Allow: /
+
+# Block known aggressive AI scrapers (Google/Bing not affected)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Omgilibot
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: ImagesiftBot
+Disallow: /
+
+# Block aggressive SEO crawlers (consume bandwidth, no value to users)
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+# Explicitly welcome the search engines that send real people.
+# We intentionally do NOT enumerate /admin, /.env, /.git, /api here —
+# admin lives behind an obfuscated slug + X-Robots-Tag noindex from
+# src/server.ts. Listing them would only hand attackers a map.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+Sitemap: https://ebtedge.net/sitemap.xml
